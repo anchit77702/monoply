@@ -1,0 +1,685 @@
+{
+  "league": 8,
+  "theme": "Space",
+  "board_name": "Galactic Colony",
+  "visual_identity": "Space stations, planets, orbital cities",
+  "difficulty_direction": "Very difficult",
+  "cumulative_rent_multiplier": 1.31593178,
+  "note": "Purchase prices are held constant across all leagues by design; only rent, rent_levels, tax and card amounts scale with the cumulative +4%/league multiplier. Board topology, space count (40) and layout are identical to League 1 in every league -- only names, flavor and the economy multiplier change.",
+  "spaces": [
+    {
+      "id": 0,
+      "type": "START",
+      "name": "Start"
+    },
+    {
+      "id": 1,
+      "type": "PROPERTY",
+      "name": "Lunar Lane",
+      "district_color_group": "Bronze",
+      "purchase_price": 100,
+      "base_rent": 13,
+      "rent_levels": [
+        0,
+        39,
+        118,
+        355,
+        526,
+        724
+      ],
+      "building_cost": 50
+    },
+    {
+      "id": 2,
+      "type": "PROPERTY",
+      "name": "Asteroid Row",
+      "district_color_group": "Bronze",
+      "purchase_price": 100,
+      "base_rent": 16,
+      "rent_levels": [
+        0,
+        47,
+        132,
+        395,
+        592,
+        790
+      ],
+      "building_cost": 50
+    },
+    {
+      "id": 3,
+      "type": "PROPERTY",
+      "name": "Comet Street",
+      "district_color_group": "Bronze",
+      "purchase_price": 120,
+      "base_rent": 18,
+      "rent_levels": [
+        0,
+        55,
+        158,
+        447,
+        632,
+        842
+      ],
+      "building_cost": 50
+    },
+    {
+      "id": 4,
+      "type": "EVENT",
+      "name": "Deep Space Signal"
+    },
+    {
+      "id": 5,
+      "type": "TRANSPORT",
+      "name": "Shuttle Bay",
+      "purchase_price": 200,
+      "base_rent": 33
+    },
+    {
+      "id": 6,
+      "type": "PROPERTY",
+      "name": "Orbit Avenue",
+      "district_color_group": "Blue",
+      "purchase_price": 140,
+      "base_rent": 21,
+      "rent_levels": [
+        0,
+        63,
+        184,
+        526,
+        737,
+        947
+      ],
+      "building_cost": 100
+    },
+    {
+      "id": 7,
+      "type": "COMMUNITY",
+      "name": "Colony Hall"
+    },
+    {
+      "id": 8,
+      "type": "PROPERTY",
+      "name": "Starlight Walk",
+      "district_color_group": "Blue",
+      "purchase_price": 140,
+      "base_rent": 21,
+      "rent_levels": [
+        0,
+        63,
+        184,
+        526,
+        737,
+        947
+      ],
+      "building_cost": 100
+    },
+    {
+      "id": 9,
+      "type": "PROPERTY",
+      "name": "Nebula Path",
+      "district_color_group": "Blue",
+      "purchase_price": 160,
+      "base_rent": 26,
+      "rent_levels": [
+        0,
+        79,
+        237,
+        658,
+        921,
+        1184
+      ],
+      "building_cost": 100
+    },
+    {
+      "id": 10,
+      "type": "DETENTION",
+      "name": "Detention"
+    },
+    {
+      "id": 11,
+      "type": "PROPERTY",
+      "name": "Space Dock Bay",
+      "district_color_group": "Cyan",
+      "purchase_price": 180,
+      "base_rent": 29,
+      "rent_levels": [
+        0,
+        87,
+        263,
+        724,
+        987,
+        1250
+      ],
+      "building_cost": 100
+    },
+    {
+      "id": 12,
+      "type": "UTILITY",
+      "name": "Solar Array",
+      "purchase_price": 150,
+      "note": "Rent = dice roll x multiplier (per game rules), unaffected by theme scaling"
+    },
+    {
+      "id": 13,
+      "type": "PROPERTY",
+      "name": "Cryo Harbor",
+      "district_color_group": "Cyan",
+      "purchase_price": 180,
+      "base_rent": 29,
+      "rent_levels": [
+        0,
+        87,
+        263,
+        724,
+        987,
+        1250
+      ],
+      "building_cost": 100
+    },
+    {
+      "id": 14,
+      "type": "PROPERTY",
+      "name": "Meteor Cove",
+      "district_color_group": "Cyan",
+      "purchase_price": 200,
+      "base_rent": 32,
+      "rent_levels": [
+        0,
+        95,
+        290,
+        790,
+        1053,
+        1316
+      ],
+      "building_cost": 100
+    },
+    {
+      "id": 15,
+      "type": "TRANSPORT",
+      "name": "Warp Gate",
+      "purchase_price": 200,
+      "base_rent": 33
+    },
+    {
+      "id": 16,
+      "type": "PROPERTY",
+      "name": "Bio-Dome Trail",
+      "district_color_group": "Green",
+      "purchase_price": 220,
+      "base_rent": 34,
+      "rent_levels": [
+        0,
+        103,
+        316,
+        855,
+        1119,
+        1382
+      ],
+      "building_cost": 150
+    },
+    {
+      "id": 17,
+      "type": "EVENT",
+      "name": "Deep Space Signal"
+    },
+    {
+      "id": 18,
+      "type": "PROPERTY",
+      "name": "Colony Ridge",
+      "district_color_group": "Green",
+      "purchase_price": 220,
+      "base_rent": 34,
+      "rent_levels": [
+        0,
+        103,
+        316,
+        855,
+        1119,
+        1382
+      ],
+      "building_cost": 150
+    },
+    {
+      "id": 19,
+      "type": "PROPERTY",
+      "name": "Terraform Row",
+      "district_color_group": "Green",
+      "purchase_price": 240,
+      "base_rent": 37,
+      "rent_levels": [
+        0,
+        111,
+        342,
+        921,
+        1184,
+        1448
+      ],
+      "building_cost": 150
+    },
+    {
+      "id": 20,
+      "type": "FREE_PARK",
+      "name": "Free Park"
+    },
+    {
+      "id": 21,
+      "type": "PROPERTY",
+      "name": "Cargo Market",
+      "district_color_group": "Yellow",
+      "purchase_price": 260,
+      "base_rent": 39,
+      "rent_levels": [
+        0,
+        118,
+        368,
+        987,
+        1250,
+        1513
+      ],
+      "building_cost": 150
+    },
+    {
+      "id": 22,
+      "type": "COMMUNITY",
+      "name": "Colony Hall"
+    },
+    {
+      "id": 23,
+      "type": "PROPERTY",
+      "name": "Trade Station",
+      "district_color_group": "Yellow",
+      "purchase_price": 260,
+      "base_rent": 39,
+      "rent_levels": [
+        0,
+        118,
+        368,
+        987,
+        1250,
+        1513
+      ],
+      "building_cost": 150
+    },
+    {
+      "id": 24,
+      "type": "PROPERTY",
+      "name": "Star Bazaar",
+      "district_color_group": "Yellow",
+      "purchase_price": 280,
+      "base_rent": 42,
+      "rent_levels": [
+        0,
+        126,
+        395,
+        1053,
+        1316,
+        1579
+      ],
+      "building_cost": 150
+    },
+    {
+      "id": 25,
+      "type": "TRANSPORT",
+      "name": "Orbital Rail",
+      "purchase_price": 200,
+      "base_rent": 33
+    },
+    {
+      "id": 26,
+      "type": "PROPERTY",
+      "name": "Reactor Row",
+      "district_color_group": "Orange",
+      "purchase_price": 300,
+      "base_rent": 45,
+      "rent_levels": [
+        0,
+        134,
+        421,
+        1119,
+        1382,
+        1645
+      ],
+      "building_cost": 200
+    },
+    {
+      "id": 27,
+      "type": "PROPERTY",
+      "name": "Fusion Avenue",
+      "district_color_group": "Orange",
+      "purchase_price": 300,
+      "base_rent": 45,
+      "rent_levels": [
+        0,
+        134,
+        421,
+        1119,
+        1382,
+        1645
+      ],
+      "building_cost": 200
+    },
+    {
+      "id": 28,
+      "type": "UTILITY",
+      "name": "Antimatter Core",
+      "purchase_price": 150,
+      "note": "Rent = dice roll x multiplier (per game rules), unaffected by theme scaling"
+    },
+    {
+      "id": 29,
+      "type": "PROPERTY",
+      "name": "Command Street",
+      "district_color_group": "Orange",
+      "purchase_price": 320,
+      "base_rent": 47,
+      "rent_levels": [
+        0,
+        142,
+        447,
+        1184,
+        1448,
+        1711
+      ],
+      "building_cost": 200
+    },
+    {
+      "id": 30,
+      "type": "GO_TO_DETENTION",
+      "name": "Go To Detention"
+    },
+    {
+      "id": 31,
+      "type": "PROPERTY",
+      "name": "Galactic Boulevard",
+      "district_color_group": "Red",
+      "purchase_price": 340,
+      "base_rent": 50,
+      "rent_levels": [
+        0,
+        150,
+        474,
+        1250,
+        1513,
+        1777
+      ],
+      "building_cost": 200
+    },
+    {
+      "id": 32,
+      "type": "PROPERTY",
+      "name": "Fleet Court",
+      "district_color_group": "Red",
+      "purchase_price": 340,
+      "base_rent": 50,
+      "rent_levels": [
+        0,
+        150,
+        474,
+        1250,
+        1513,
+        1777
+      ],
+      "building_cost": 200
+    },
+    {
+      "id": 33,
+      "type": "EVENT",
+      "name": "Deep Space Signal"
+    },
+    {
+      "id": 34,
+      "type": "PROPERTY",
+      "name": "Starport Row",
+      "district_color_group": "Red",
+      "purchase_price": 360,
+      "base_rent": 53,
+      "rent_levels": [
+        0,
+        158,
+        500,
+        1316,
+        1579,
+        1842
+      ],
+      "building_cost": 200
+    },
+    {
+      "id": 35,
+      "type": "TRANSPORT",
+      "name": "Interstellar Port",
+      "purchase_price": 200,
+      "base_rent": 33
+    },
+    {
+      "id": 36,
+      "type": "TAX",
+      "name": "Colony Tax",
+      "amount": 197
+    },
+    {
+      "id": 37,
+      "type": "PROPERTY",
+      "name": "Mothership Spire",
+      "district_color_group": "Premium",
+      "purchase_price": 400,
+      "base_rent": 66,
+      "rent_levels": [
+        0,
+        197,
+        592,
+        1448,
+        1711,
+        2105
+      ],
+      "building_cost": 250
+    },
+    {
+      "id": 38,
+      "type": "TAX",
+      "name": "Docking Fee",
+      "amount": 132
+    },
+    {
+      "id": 39,
+      "type": "PROPERTY",
+      "name": "Command Citadel",
+      "district_color_group": "Premium",
+      "purchase_price": 450,
+      "base_rent": 79,
+      "rent_levels": [
+        0,
+        237,
+        658,
+        1579,
+        1974,
+        2632
+      ],
+      "building_cost": 250
+    }
+  ],
+  "event_cards": [
+    {
+      "id": "event_power_surge",
+      "name": "Cosmic energy Surge",
+      "description": "The cosmic energy overloads in your favour. Receive ₡132.",
+      "deck": "EVENT",
+      "effect": "GAIN_CREDITS",
+      "amount": 132
+    },
+    {
+      "id": "event_broken_sign",
+      "name": "Broken Signage",
+      "description": "Local signage failure. Pay ₡99.",
+      "deck": "EVENT",
+      "effect": "PAY_CREDITS",
+      "amount": 99
+    },
+    {
+      "id": "event_delivery_bonus",
+      "name": "Delivery Bonus",
+      "description": "A freight contract pays out. Receive ₡66.",
+      "deck": "EVENT",
+      "effect": "GAIN_CREDITS",
+      "amount": 66
+    },
+    {
+      "id": "event_festival",
+      "name": "Local Festival",
+      "description": "Every other player pays you ₡33.",
+      "deck": "EVENT",
+      "effect": "COLLECT_FROM_EACH",
+      "amount": 33
+    },
+    {
+      "id": "event_investor",
+      "name": "Investor Interest",
+      "description": "A backer buys in. Receive ₡197.",
+      "deck": "EVENT",
+      "effect": "GAIN_CREDITS",
+      "amount": 197
+    },
+    {
+      "id": "event_fine",
+      "name": "Traffic Fine",
+      "description": "A minor violation. Pay ₡66.",
+      "deck": "EVENT",
+      "effect": "PAY_CREDITS",
+      "amount": 66
+    },
+    {
+      "id": "event_shortcut",
+      "name": "Shortcut",
+      "description": "Take the shortcut. Move forward 3 spaces.",
+      "deck": "EVENT",
+      "effect": "MOVE_RELATIVE",
+      "amount": 0,
+      "movement": 3
+    },
+    {
+      "id": "event_repair",
+      "name": "Emergency Repair",
+      "description": "Something breaks down. Pay ₡132.",
+      "deck": "EVENT",
+      "effect": "PAY_CREDITS",
+      "amount": 132
+    },
+    {
+      "id": "event_summons",
+      "name": "Colony Command Summons",
+      "description": "Report to the nearest transport hub.",
+      "deck": "EVENT",
+      "effect": "MOVE_TO_SPACE",
+      "amount": 0,
+      "target_hint": "nearest transport space"
+    },
+    {
+      "id": "event_curfew",
+      "name": "Curfew Sweep",
+      "description": "Detained by Colony Command. Go to The Brig.",
+      "deck": "EVENT",
+      "effect": "GO_TO_DETENTION",
+      "amount": 0
+    },
+    {
+      "id": "event_audit",
+      "name": "Colony Command Audit",
+      "description": "Pay ₡33 per basic property and ₡132 per premium property.",
+      "deck": "EVENT",
+      "effect": "REPAIR_PER_BUILDING",
+      "amount": 33,
+      "amount_premium": 132
+    },
+    {
+      "id": "event_clearance",
+      "name": "Clearance Pass",
+      "description": "Keep this card to leave The Brig free of charge.",
+      "deck": "EVENT",
+      "effect": "GET_OUT_CARD",
+      "amount": 0
+    }
+  ],
+  "community_cards": [
+    {
+      "id": "community_grant",
+      "name": "Colony Command Grant",
+      "description": "The Colony Command funds your district. Receive ₡263.",
+      "deck": "COMMUNITY",
+      "effect": "GAIN_CREDITS",
+      "amount": 263
+    },
+    {
+      "id": "community_refund",
+      "name": "Transport Refund",
+      "description": "Overpaid fares returned. Receive ₡99.",
+      "deck": "COMMUNITY",
+      "effect": "GAIN_CREDITS",
+      "amount": 99
+    },
+    {
+      "id": "community_comm_repair",
+      "name": "Community Repair",
+      "description": "You fund local repairs. Pay ₡132.",
+      "deck": "COMMUNITY",
+      "effect": "PAY_CREDITS",
+      "amount": 132
+    },
+    {
+      "id": "community_investment",
+      "name": "Local Investment",
+      "description": "You back a promising venture. Pay ₡197.",
+      "deck": "COMMUNITY",
+      "effect": "PAY_CREDITS",
+      "amount": 197
+    },
+    {
+      "id": "community_lost_wallet",
+      "name": "Lost Credit Chip",
+      "description": "Recovered and returned to you. Receive ₡66.",
+      "deck": "COMMUNITY",
+      "effect": "GAIN_CREDITS",
+      "amount": 66
+    },
+    {
+      "id": "community_block_party",
+      "name": "Block Party",
+      "description": "You sponsor the celebration. Pay each player ₡33.",
+      "deck": "COMMUNITY",
+      "effect": "PAY_EACH",
+      "amount": 33
+    },
+    {
+      "id": "community_subsidy",
+      "name": "Subsidy",
+      "description": "A grant is approved. Receive ₡158.",
+      "deck": "COMMUNITY",
+      "effect": "GAIN_CREDITS",
+      "amount": 158
+    },
+    {
+      "id": "community_reset",
+      "name": "Zoning Reset",
+      "description": "Report to START and collect your reward.",
+      "deck": "COMMUNITY",
+      "effect": "MOVE_TO_SPACE",
+      "amount": 0,
+      "target_hint": "START"
+    },
+    {
+      "id": "community_release",
+      "name": "Permit Release",
+      "description": "Keep this card to leave The Brig free of charge.",
+      "deck": "COMMUNITY",
+      "effect": "GET_OUT_CARD",
+      "amount": 0
+    },
+    {
+      "id": "community_levy",
+      "name": "Backdated Levy",
+      "description": "Assessment corrected. Pay ₡105.",
+      "deck": "COMMUNITY",
+      "effect": "PAY_CREDITS",
+      "amount": 105
+    }
+  ]
+}

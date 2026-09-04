@@ -1,0 +1,685 @@
+{
+  "league": 1,
+  "theme": "Classic",
+  "board_name": "Classic City",
+  "visual_identity": "Traditional Monopoly-inspired city with a light neon-tech accent",
+  "difficulty_direction": "Standard",
+  "cumulative_rent_multiplier": 1.0,
+  "note": "Purchase prices are held constant across all leagues by design; only rent, rent_levels, tax and card amounts scale with the cumulative +4%/league multiplier. Board topology, space count (40) and layout are identical to League 1 in every league -- only names, flavor and the economy multiplier change.",
+  "spaces": [
+    {
+      "id": 0,
+      "type": "START",
+      "name": "Start"
+    },
+    {
+      "id": 1,
+      "type": "PROPERTY",
+      "name": "Pixel Plaza",
+      "district_color_group": "Bronze",
+      "purchase_price": 100,
+      "base_rent": 10,
+      "rent_levels": [
+        0,
+        30,
+        90,
+        270,
+        400,
+        550
+      ],
+      "building_cost": 50
+    },
+    {
+      "id": 2,
+      "type": "PROPERTY",
+      "name": "Arcade Alley",
+      "district_color_group": "Bronze",
+      "purchase_price": 100,
+      "base_rent": 12,
+      "rent_levels": [
+        0,
+        36,
+        100,
+        300,
+        450,
+        600
+      ],
+      "building_cost": 50
+    },
+    {
+      "id": 3,
+      "type": "PROPERTY",
+      "name": "Retro Street",
+      "district_color_group": "Bronze",
+      "purchase_price": 120,
+      "base_rent": 14,
+      "rent_levels": [
+        0,
+        42,
+        120,
+        340,
+        480,
+        640
+      ],
+      "building_cost": 50
+    },
+    {
+      "id": 4,
+      "type": "EVENT",
+      "name": "Event Terminal"
+    },
+    {
+      "id": 5,
+      "type": "TRANSPORT",
+      "name": "Neon Rail",
+      "purchase_price": 200,
+      "base_rent": 25
+    },
+    {
+      "id": 6,
+      "type": "PROPERTY",
+      "name": "Aurora Avenue",
+      "district_color_group": "Blue",
+      "purchase_price": 140,
+      "base_rent": 16,
+      "rent_levels": [
+        0,
+        48,
+        140,
+        400,
+        560,
+        720
+      ],
+      "building_cost": 100
+    },
+    {
+      "id": 7,
+      "type": "COMMUNITY",
+      "name": "Community Hub"
+    },
+    {
+      "id": 8,
+      "type": "PROPERTY",
+      "name": "Moonlight Street",
+      "district_color_group": "Blue",
+      "purchase_price": 140,
+      "base_rent": 16,
+      "rent_levels": [
+        0,
+        48,
+        140,
+        400,
+        560,
+        720
+      ],
+      "building_cost": 100
+    },
+    {
+      "id": 9,
+      "type": "PROPERTY",
+      "name": "Star Boulevard",
+      "district_color_group": "Blue",
+      "purchase_price": 160,
+      "base_rent": 20,
+      "rent_levels": [
+        0,
+        60,
+        180,
+        500,
+        700,
+        900
+      ],
+      "building_cost": 100
+    },
+    {
+      "id": 10,
+      "type": "DETENTION",
+      "name": "Detention"
+    },
+    {
+      "id": 11,
+      "type": "PROPERTY",
+      "name": "Riverside Drive",
+      "district_color_group": "Cyan",
+      "purchase_price": 180,
+      "base_rent": 22,
+      "rent_levels": [
+        0,
+        66,
+        200,
+        550,
+        750,
+        950
+      ],
+      "building_cost": 100
+    },
+    {
+      "id": 12,
+      "type": "UTILITY",
+      "name": "Neon Energy",
+      "purchase_price": 150,
+      "note": "Rent = dice roll x multiplier (per game rules), unaffected by theme scaling"
+    },
+    {
+      "id": 13,
+      "type": "PROPERTY",
+      "name": "Crystal Harbor",
+      "district_color_group": "Cyan",
+      "purchase_price": 180,
+      "base_rent": 22,
+      "rent_levels": [
+        0,
+        66,
+        200,
+        550,
+        750,
+        950
+      ],
+      "building_cost": 100
+    },
+    {
+      "id": 14,
+      "type": "PROPERTY",
+      "name": "Ocean View",
+      "district_color_group": "Cyan",
+      "purchase_price": 200,
+      "base_rent": 24,
+      "rent_levels": [
+        0,
+        72,
+        220,
+        600,
+        800,
+        1000
+      ],
+      "building_cost": 100
+    },
+    {
+      "id": 15,
+      "type": "TRANSPORT",
+      "name": "Sky Transit",
+      "purchase_price": 200,
+      "base_rent": 25
+    },
+    {
+      "id": 16,
+      "type": "PROPERTY",
+      "name": "Innovation Square",
+      "district_color_group": "Green",
+      "purchase_price": 220,
+      "base_rent": 26,
+      "rent_levels": [
+        0,
+        78,
+        240,
+        650,
+        850,
+        1050
+      ],
+      "building_cost": 150
+    },
+    {
+      "id": 17,
+      "type": "EVENT",
+      "name": "Event Terminal"
+    },
+    {
+      "id": 18,
+      "type": "PROPERTY",
+      "name": "Tech Park",
+      "district_color_group": "Green",
+      "purchase_price": 220,
+      "base_rent": 26,
+      "rent_levels": [
+        0,
+        78,
+        240,
+        650,
+        850,
+        1050
+      ],
+      "building_cost": 150
+    },
+    {
+      "id": 19,
+      "type": "PROPERTY",
+      "name": "Quantum Road",
+      "district_color_group": "Green",
+      "purchase_price": 240,
+      "base_rent": 28,
+      "rent_levels": [
+        0,
+        84,
+        260,
+        700,
+        900,
+        1100
+      ],
+      "building_cost": 150
+    },
+    {
+      "id": 20,
+      "type": "FREE_PARK",
+      "name": "Free Park"
+    },
+    {
+      "id": 21,
+      "type": "PROPERTY",
+      "name": "Central Mall",
+      "district_color_group": "Yellow",
+      "purchase_price": 260,
+      "base_rent": 30,
+      "rent_levels": [
+        0,
+        90,
+        280,
+        750,
+        950,
+        1150
+      ],
+      "building_cost": 150
+    },
+    {
+      "id": 22,
+      "type": "COMMUNITY",
+      "name": "Community Hub"
+    },
+    {
+      "id": 23,
+      "type": "PROPERTY",
+      "name": "Sunset Market",
+      "district_color_group": "Yellow",
+      "purchase_price": 260,
+      "base_rent": 30,
+      "rent_levels": [
+        0,
+        90,
+        280,
+        750,
+        950,
+        1150
+      ],
+      "building_cost": 150
+    },
+    {
+      "id": 24,
+      "type": "PROPERTY",
+      "name": "Golden Avenue",
+      "district_color_group": "Yellow",
+      "purchase_price": 280,
+      "base_rent": 32,
+      "rent_levels": [
+        0,
+        96,
+        300,
+        800,
+        1000,
+        1200
+      ],
+      "building_cost": 150
+    },
+    {
+      "id": 25,
+      "type": "TRANSPORT",
+      "name": "Metro Hub",
+      "purchase_price": 200,
+      "base_rent": 25
+    },
+    {
+      "id": 26,
+      "type": "PROPERTY",
+      "name": "Cyber District",
+      "district_color_group": "Orange",
+      "purchase_price": 300,
+      "base_rent": 34,
+      "rent_levels": [
+        0,
+        102,
+        320,
+        850,
+        1050,
+        1250
+      ],
+      "building_cost": 200
+    },
+    {
+      "id": 27,
+      "type": "PROPERTY",
+      "name": "Circuit Avenue",
+      "district_color_group": "Orange",
+      "purchase_price": 300,
+      "base_rent": 34,
+      "rent_levels": [
+        0,
+        102,
+        320,
+        850,
+        1050,
+        1250
+      ],
+      "building_cost": 200
+    },
+    {
+      "id": 28,
+      "type": "UTILITY",
+      "name": "HyperNet Communications",
+      "purchase_price": 150,
+      "note": "Rent = dice roll x multiplier (per game rules), unaffected by theme scaling"
+    },
+    {
+      "id": 29,
+      "type": "PROPERTY",
+      "name": "Data Street",
+      "district_color_group": "Orange",
+      "purchase_price": 320,
+      "base_rent": 36,
+      "rent_levels": [
+        0,
+        108,
+        340,
+        900,
+        1100,
+        1300
+      ],
+      "building_cost": 200
+    },
+    {
+      "id": 30,
+      "type": "GO_TO_DETENTION",
+      "name": "Go To Detention"
+    },
+    {
+      "id": 31,
+      "type": "PROPERTY",
+      "name": "Downtown Boulevard",
+      "district_color_group": "Red",
+      "purchase_price": 340,
+      "base_rent": 38,
+      "rent_levels": [
+        0,
+        114,
+        360,
+        950,
+        1150,
+        1350
+      ],
+      "building_cost": 200
+    },
+    {
+      "id": 32,
+      "type": "PROPERTY",
+      "name": "Metro Center",
+      "district_color_group": "Red",
+      "purchase_price": 340,
+      "base_rent": 38,
+      "rent_levels": [
+        0,
+        114,
+        360,
+        950,
+        1150,
+        1350
+      ],
+      "building_cost": 200
+    },
+    {
+      "id": 33,
+      "type": "EVENT",
+      "name": "Event Terminal"
+    },
+    {
+      "id": 34,
+      "type": "PROPERTY",
+      "name": "Grand Avenue",
+      "district_color_group": "Red",
+      "purchase_price": 360,
+      "base_rent": 40,
+      "rent_levels": [
+        0,
+        120,
+        380,
+        1000,
+        1200,
+        1400
+      ],
+      "building_cost": 200
+    },
+    {
+      "id": 35,
+      "type": "TRANSPORT",
+      "name": "Harbor Terminal",
+      "purchase_price": 200,
+      "base_rent": 25
+    },
+    {
+      "id": 36,
+      "type": "TAX",
+      "name": "City Tax",
+      "amount": 150
+    },
+    {
+      "id": 37,
+      "type": "PROPERTY",
+      "name": "Skyline Towers",
+      "district_color_group": "Premium",
+      "purchase_price": 400,
+      "base_rent": 50,
+      "rent_levels": [
+        0,
+        150,
+        450,
+        1100,
+        1300,
+        1600
+      ],
+      "building_cost": 250
+    },
+    {
+      "id": 38,
+      "type": "TAX",
+      "name": "Luxury Fee",
+      "amount": 100
+    },
+    {
+      "id": 39,
+      "type": "PROPERTY",
+      "name": "Neon Boulevard",
+      "district_color_group": "Premium",
+      "purchase_price": 450,
+      "base_rent": 60,
+      "rent_levels": [
+        0,
+        180,
+        500,
+        1200,
+        1500,
+        2000
+      ],
+      "building_cost": 250
+    }
+  ],
+  "event_cards": [
+    {
+      "id": "event_power_surge",
+      "name": "Grid Surge",
+      "description": "The grid overloads in your favour. Receive ₡100.",
+      "deck": "EVENT",
+      "effect": "GAIN_CREDITS",
+      "amount": 100
+    },
+    {
+      "id": "event_broken_sign",
+      "name": "Broken Signage",
+      "description": "Local signage failure. Pay ₡75.",
+      "deck": "EVENT",
+      "effect": "PAY_CREDITS",
+      "amount": 75
+    },
+    {
+      "id": "event_delivery_bonus",
+      "name": "Delivery Bonus",
+      "description": "A freight contract pays out. Receive ₡50.",
+      "deck": "EVENT",
+      "effect": "GAIN_CREDITS",
+      "amount": 50
+    },
+    {
+      "id": "event_festival",
+      "name": "Local Festival",
+      "description": "Every other player pays you ₡25.",
+      "deck": "EVENT",
+      "effect": "COLLECT_FROM_EACH",
+      "amount": 25
+    },
+    {
+      "id": "event_investor",
+      "name": "Investor Interest",
+      "description": "A backer buys in. Receive ₡150.",
+      "deck": "EVENT",
+      "effect": "GAIN_CREDITS",
+      "amount": 150
+    },
+    {
+      "id": "event_fine",
+      "name": "Traffic Fine",
+      "description": "A minor violation. Pay ₡50.",
+      "deck": "EVENT",
+      "effect": "PAY_CREDITS",
+      "amount": 50
+    },
+    {
+      "id": "event_shortcut",
+      "name": "Shortcut",
+      "description": "Take the shortcut. Move forward 3 spaces.",
+      "deck": "EVENT",
+      "effect": "MOVE_RELATIVE",
+      "amount": 0,
+      "movement": 3
+    },
+    {
+      "id": "event_repair",
+      "name": "Emergency Repair",
+      "description": "Something breaks down. Pay ₡100.",
+      "deck": "EVENT",
+      "effect": "PAY_CREDITS",
+      "amount": 100
+    },
+    {
+      "id": "event_summons",
+      "name": "City Council Summons",
+      "description": "Report to the nearest transport hub.",
+      "deck": "EVENT",
+      "effect": "MOVE_TO_SPACE",
+      "amount": 0,
+      "target_hint": "nearest transport space"
+    },
+    {
+      "id": "event_curfew",
+      "name": "Curfew Sweep",
+      "description": "Detained by City Council. Go to Detention.",
+      "deck": "EVENT",
+      "effect": "GO_TO_DETENTION",
+      "amount": 0
+    },
+    {
+      "id": "event_audit",
+      "name": "City Council Audit",
+      "description": "Pay ₡25 per basic property and ₡100 per premium property.",
+      "deck": "EVENT",
+      "effect": "REPAIR_PER_BUILDING",
+      "amount": 25,
+      "amount_premium": 100
+    },
+    {
+      "id": "event_clearance",
+      "name": "Clearance Pass",
+      "description": "Keep this card to leave Detention free of charge.",
+      "deck": "EVENT",
+      "effect": "GET_OUT_CARD",
+      "amount": 0
+    }
+  ],
+  "community_cards": [
+    {
+      "id": "community_grant",
+      "name": "City Council Grant",
+      "description": "The City Council funds your district. Receive ₡200.",
+      "deck": "COMMUNITY",
+      "effect": "GAIN_CREDITS",
+      "amount": 200
+    },
+    {
+      "id": "community_refund",
+      "name": "Transport Refund",
+      "description": "Overpaid fares returned. Receive ₡75.",
+      "deck": "COMMUNITY",
+      "effect": "GAIN_CREDITS",
+      "amount": 75
+    },
+    {
+      "id": "community_comm_repair",
+      "name": "Community Repair",
+      "description": "You fund local repairs. Pay ₡100.",
+      "deck": "COMMUNITY",
+      "effect": "PAY_CREDITS",
+      "amount": 100
+    },
+    {
+      "id": "community_investment",
+      "name": "Local Investment",
+      "description": "You back a promising venture. Pay ₡150.",
+      "deck": "COMMUNITY",
+      "effect": "PAY_CREDITS",
+      "amount": 150
+    },
+    {
+      "id": "community_lost_wallet",
+      "name": "Lost Credit Chip",
+      "description": "Recovered and returned to you. Receive ₡50.",
+      "deck": "COMMUNITY",
+      "effect": "GAIN_CREDITS",
+      "amount": 50
+    },
+    {
+      "id": "community_block_party",
+      "name": "Block Party",
+      "description": "You sponsor the celebration. Pay each player ₡25.",
+      "deck": "COMMUNITY",
+      "effect": "PAY_EACH",
+      "amount": 25
+    },
+    {
+      "id": "community_subsidy",
+      "name": "Subsidy",
+      "description": "A grant is approved. Receive ₡120.",
+      "deck": "COMMUNITY",
+      "effect": "GAIN_CREDITS",
+      "amount": 120
+    },
+    {
+      "id": "community_reset",
+      "name": "Zoning Reset",
+      "description": "Report to START and collect your reward.",
+      "deck": "COMMUNITY",
+      "effect": "MOVE_TO_SPACE",
+      "amount": 0,
+      "target_hint": "START"
+    },
+    {
+      "id": "community_release",
+      "name": "Permit Release",
+      "description": "Keep this card to leave Detention free of charge.",
+      "deck": "COMMUNITY",
+      "effect": "GET_OUT_CARD",
+      "amount": 0
+    },
+    {
+      "id": "community_levy",
+      "name": "Backdated Levy",
+      "description": "Assessment corrected. Pay ₡80.",
+      "deck": "COMMUNITY",
+      "effect": "PAY_CREDITS",
+      "amount": 80
+    }
+  ]
+}

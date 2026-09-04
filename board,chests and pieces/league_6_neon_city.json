@@ -1,0 +1,685 @@
+{
+  "league": 6,
+  "theme": "Cyberpunk",
+  "board_name": "Neon City",
+  "visual_identity": "Neon skyscrapers, holograms, futuristic streets",
+  "difficulty_direction": "High intensity",
+  "cumulative_rent_multiplier": 1.2166529024,
+  "note": "Purchase prices are held constant across all leagues by design; only rent, rent_levels, tax and card amounts scale with the cumulative +4%/league multiplier. Board topology, space count (40) and layout are identical to League 1 in every league -- only names, flavor and the economy multiplier change.",
+  "spaces": [
+    {
+      "id": 0,
+      "type": "START",
+      "name": "Start"
+    },
+    {
+      "id": 1,
+      "type": "PROPERTY",
+      "name": "Chrome Alley",
+      "district_color_group": "Bronze",
+      "purchase_price": 100,
+      "base_rent": 12,
+      "rent_levels": [
+        0,
+        36,
+        109,
+        328,
+        487,
+        669
+      ],
+      "building_cost": 50
+    },
+    {
+      "id": 2,
+      "type": "PROPERTY",
+      "name": "Circuit Row",
+      "district_color_group": "Bronze",
+      "purchase_price": 100,
+      "base_rent": 15,
+      "rent_levels": [
+        0,
+        44,
+        122,
+        365,
+        547,
+        730
+      ],
+      "building_cost": 50
+    },
+    {
+      "id": 3,
+      "type": "PROPERTY",
+      "name": "Static Street",
+      "district_color_group": "Bronze",
+      "purchase_price": 120,
+      "base_rent": 17,
+      "rent_levels": [
+        0,
+        51,
+        146,
+        414,
+        584,
+        779
+      ],
+      "building_cost": 50
+    },
+    {
+      "id": 4,
+      "type": "EVENT",
+      "name": "Data Broadcast"
+    },
+    {
+      "id": 5,
+      "type": "TRANSPORT",
+      "name": "Maglev Line",
+      "purchase_price": 200,
+      "base_rent": 30
+    },
+    {
+      "id": 6,
+      "type": "PROPERTY",
+      "name": "Hologram Avenue",
+      "district_color_group": "Blue",
+      "purchase_price": 140,
+      "base_rent": 19,
+      "rent_levels": [
+        0,
+        58,
+        170,
+        487,
+        681,
+        876
+      ],
+      "building_cost": 100
+    },
+    {
+      "id": 7,
+      "type": "COMMUNITY",
+      "name": "Network Hub"
+    },
+    {
+      "id": 8,
+      "type": "PROPERTY",
+      "name": "Pulse Boulevard",
+      "district_color_group": "Blue",
+      "purchase_price": 140,
+      "base_rent": 19,
+      "rent_levels": [
+        0,
+        58,
+        170,
+        487,
+        681,
+        876
+      ],
+      "building_cost": 100
+    },
+    {
+      "id": 9,
+      "type": "PROPERTY",
+      "name": "Cyber Row",
+      "district_color_group": "Blue",
+      "purchase_price": 160,
+      "base_rent": 24,
+      "rent_levels": [
+        0,
+        73,
+        219,
+        608,
+        852,
+        1095
+      ],
+      "building_cost": 100
+    },
+    {
+      "id": 10,
+      "type": "DETENTION",
+      "name": "Detention"
+    },
+    {
+      "id": 11,
+      "type": "PROPERTY",
+      "name": "Datastream Drive",
+      "district_color_group": "Cyan",
+      "purchase_price": 180,
+      "base_rent": 27,
+      "rent_levels": [
+        0,
+        80,
+        243,
+        669,
+        912,
+        1156
+      ],
+      "building_cost": 100
+    },
+    {
+      "id": 12,
+      "type": "UTILITY",
+      "name": "Fusion Grid",
+      "purchase_price": 150,
+      "note": "Rent = dice roll x multiplier (per game rules), unaffected by theme scaling"
+    },
+    {
+      "id": 13,
+      "type": "PROPERTY",
+      "name": "Server Row",
+      "district_color_group": "Cyan",
+      "purchase_price": 180,
+      "base_rent": 27,
+      "rent_levels": [
+        0,
+        80,
+        243,
+        669,
+        912,
+        1156
+      ],
+      "building_cost": 100
+    },
+    {
+      "id": 14,
+      "type": "PROPERTY",
+      "name": "Signal Bay",
+      "district_color_group": "Cyan",
+      "purchase_price": 200,
+      "base_rent": 29,
+      "rent_levels": [
+        0,
+        88,
+        268,
+        730,
+        973,
+        1217
+      ],
+      "building_cost": 100
+    },
+    {
+      "id": 15,
+      "type": "TRANSPORT",
+      "name": "Drone Port",
+      "purchase_price": 200,
+      "base_rent": 30
+    },
+    {
+      "id": 16,
+      "type": "PROPERTY",
+      "name": "Android Square",
+      "district_color_group": "Green",
+      "purchase_price": 220,
+      "base_rent": 32,
+      "rent_levels": [
+        0,
+        95,
+        292,
+        791,
+        1034,
+        1277
+      ],
+      "building_cost": 150
+    },
+    {
+      "id": 17,
+      "type": "EVENT",
+      "name": "Data Broadcast"
+    },
+    {
+      "id": 18,
+      "type": "PROPERTY",
+      "name": "Synth Street",
+      "district_color_group": "Green",
+      "purchase_price": 220,
+      "base_rent": 32,
+      "rent_levels": [
+        0,
+        95,
+        292,
+        791,
+        1034,
+        1277
+      ],
+      "building_cost": 150
+    },
+    {
+      "id": 19,
+      "type": "PROPERTY",
+      "name": "Nanotech Row",
+      "district_color_group": "Green",
+      "purchase_price": 240,
+      "base_rent": 34,
+      "rent_levels": [
+        0,
+        102,
+        316,
+        852,
+        1095,
+        1338
+      ],
+      "building_cost": 150
+    },
+    {
+      "id": 20,
+      "type": "FREE_PARK",
+      "name": "Free Park"
+    },
+    {
+      "id": 21,
+      "type": "PROPERTY",
+      "name": "Neon Market",
+      "district_color_group": "Yellow",
+      "purchase_price": 260,
+      "base_rent": 36,
+      "rent_levels": [
+        0,
+        109,
+        341,
+        912,
+        1156,
+        1399
+      ],
+      "building_cost": 150
+    },
+    {
+      "id": 22,
+      "type": "COMMUNITY",
+      "name": "Network Hub"
+    },
+    {
+      "id": 23,
+      "type": "PROPERTY",
+      "name": "Black Market Row",
+      "district_color_group": "Yellow",
+      "purchase_price": 260,
+      "base_rent": 36,
+      "rent_levels": [
+        0,
+        109,
+        341,
+        912,
+        1156,
+        1399
+      ],
+      "building_cost": 150
+    },
+    {
+      "id": 24,
+      "type": "PROPERTY",
+      "name": "Chrome Bazaar",
+      "district_color_group": "Yellow",
+      "purchase_price": 280,
+      "base_rent": 39,
+      "rent_levels": [
+        0,
+        117,
+        365,
+        973,
+        1217,
+        1460
+      ],
+      "building_cost": 150
+    },
+    {
+      "id": 25,
+      "type": "TRANSPORT",
+      "name": "Sky Rail",
+      "purchase_price": 200,
+      "base_rent": 30
+    },
+    {
+      "id": 26,
+      "type": "PROPERTY",
+      "name": "Hacker's Den",
+      "district_color_group": "Orange",
+      "purchase_price": 300,
+      "base_rent": 41,
+      "rent_levels": [
+        0,
+        124,
+        389,
+        1034,
+        1277,
+        1521
+      ],
+      "building_cost": 200
+    },
+    {
+      "id": 27,
+      "type": "PROPERTY",
+      "name": "Firewall Avenue",
+      "district_color_group": "Orange",
+      "purchase_price": 300,
+      "base_rent": 41,
+      "rent_levels": [
+        0,
+        124,
+        389,
+        1034,
+        1277,
+        1521
+      ],
+      "building_cost": 200
+    },
+    {
+      "id": 28,
+      "type": "UTILITY",
+      "name": "Quantum Net",
+      "purchase_price": 150,
+      "note": "Rent = dice roll x multiplier (per game rules), unaffected by theme scaling"
+    },
+    {
+      "id": 29,
+      "type": "PROPERTY",
+      "name": "Mainframe Street",
+      "district_color_group": "Orange",
+      "purchase_price": 320,
+      "base_rent": 44,
+      "rent_levels": [
+        0,
+        131,
+        414,
+        1095,
+        1338,
+        1582
+      ],
+      "building_cost": 200
+    },
+    {
+      "id": 30,
+      "type": "GO_TO_DETENTION",
+      "name": "Go To Detention"
+    },
+    {
+      "id": 31,
+      "type": "PROPERTY",
+      "name": "Downtown Grid",
+      "district_color_group": "Red",
+      "purchase_price": 340,
+      "base_rent": 46,
+      "rent_levels": [
+        0,
+        139,
+        438,
+        1156,
+        1399,
+        1642
+      ],
+      "building_cost": 200
+    },
+    {
+      "id": 32,
+      "type": "PROPERTY",
+      "name": "Corporate Row",
+      "district_color_group": "Red",
+      "purchase_price": 340,
+      "base_rent": 46,
+      "rent_levels": [
+        0,
+        139,
+        438,
+        1156,
+        1399,
+        1642
+      ],
+      "building_cost": 200
+    },
+    {
+      "id": 33,
+      "type": "EVENT",
+      "name": "Data Broadcast"
+    },
+    {
+      "id": 34,
+      "type": "PROPERTY",
+      "name": "Skyline Circuit",
+      "district_color_group": "Red",
+      "purchase_price": 360,
+      "base_rent": 49,
+      "rent_levels": [
+        0,
+        146,
+        462,
+        1217,
+        1460,
+        1703
+      ],
+      "building_cost": 200
+    },
+    {
+      "id": 35,
+      "type": "TRANSPORT",
+      "name": "Underground Tram",
+      "purchase_price": 200,
+      "base_rent": 30
+    },
+    {
+      "id": 36,
+      "type": "TAX",
+      "name": "Corp Tax",
+      "amount": 182
+    },
+    {
+      "id": 37,
+      "type": "PROPERTY",
+      "name": "Megatower",
+      "district_color_group": "Premium",
+      "purchase_price": 400,
+      "base_rent": 61,
+      "rent_levels": [
+        0,
+        182,
+        547,
+        1338,
+        1582,
+        1947
+      ],
+      "building_cost": 250
+    },
+    {
+      "id": 38,
+      "type": "TAX",
+      "name": "Access Fee",
+      "amount": 122
+    },
+    {
+      "id": 39,
+      "type": "PROPERTY",
+      "name": "Overlord Spire",
+      "district_color_group": "Premium",
+      "purchase_price": 450,
+      "base_rent": 73,
+      "rent_levels": [
+        0,
+        219,
+        608,
+        1460,
+        1825,
+        2433
+      ],
+      "building_cost": 250
+    }
+  ],
+  "event_cards": [
+    {
+      "id": "event_power_surge",
+      "name": "Network Surge",
+      "description": "The network overloads in your favour. Receive ₡122.",
+      "deck": "EVENT",
+      "effect": "GAIN_CREDITS",
+      "amount": 122
+    },
+    {
+      "id": "event_broken_sign",
+      "name": "Broken Signage",
+      "description": "Local signage failure. Pay ₡91.",
+      "deck": "EVENT",
+      "effect": "PAY_CREDITS",
+      "amount": 91
+    },
+    {
+      "id": "event_delivery_bonus",
+      "name": "Delivery Bonus",
+      "description": "A freight contract pays out. Receive ₡61.",
+      "deck": "EVENT",
+      "effect": "GAIN_CREDITS",
+      "amount": 61
+    },
+    {
+      "id": "event_festival",
+      "name": "Local Festival",
+      "description": "Every other player pays you ₡30.",
+      "deck": "EVENT",
+      "effect": "COLLECT_FROM_EACH",
+      "amount": 30
+    },
+    {
+      "id": "event_investor",
+      "name": "Investor Interest",
+      "description": "A backer buys in. Receive ₡182.",
+      "deck": "EVENT",
+      "effect": "GAIN_CREDITS",
+      "amount": 182
+    },
+    {
+      "id": "event_fine",
+      "name": "Traffic Fine",
+      "description": "A minor violation. Pay ₡61.",
+      "deck": "EVENT",
+      "effect": "PAY_CREDITS",
+      "amount": 61
+    },
+    {
+      "id": "event_shortcut",
+      "name": "Shortcut",
+      "description": "Take the shortcut. Move forward 3 spaces.",
+      "deck": "EVENT",
+      "effect": "MOVE_RELATIVE",
+      "amount": 0,
+      "movement": 3
+    },
+    {
+      "id": "event_repair",
+      "name": "Emergency Repair",
+      "description": "Something breaks down. Pay ₡122.",
+      "deck": "EVENT",
+      "effect": "PAY_CREDITS",
+      "amount": 122
+    },
+    {
+      "id": "event_summons",
+      "name": "MegaCorp Directorate Summons",
+      "description": "Report to the nearest transport hub.",
+      "deck": "EVENT",
+      "effect": "MOVE_TO_SPACE",
+      "amount": 0,
+      "target_hint": "nearest transport space"
+    },
+    {
+      "id": "event_curfew",
+      "name": "Curfew Sweep",
+      "description": "Detained by MegaCorp Directorate. Go to Lockdown.",
+      "deck": "EVENT",
+      "effect": "GO_TO_DETENTION",
+      "amount": 0
+    },
+    {
+      "id": "event_audit",
+      "name": "MegaCorp Directorate Audit",
+      "description": "Pay ₡30 per basic property and ₡122 per premium property.",
+      "deck": "EVENT",
+      "effect": "REPAIR_PER_BUILDING",
+      "amount": 30,
+      "amount_premium": 122
+    },
+    {
+      "id": "event_clearance",
+      "name": "Clearance Pass",
+      "description": "Keep this card to leave Lockdown free of charge.",
+      "deck": "EVENT",
+      "effect": "GET_OUT_CARD",
+      "amount": 0
+    }
+  ],
+  "community_cards": [
+    {
+      "id": "community_grant",
+      "name": "MegaCorp Directorate Grant",
+      "description": "The MegaCorp Directorate funds your district. Receive ₡243.",
+      "deck": "COMMUNITY",
+      "effect": "GAIN_CREDITS",
+      "amount": 243
+    },
+    {
+      "id": "community_refund",
+      "name": "Transport Refund",
+      "description": "Overpaid fares returned. Receive ₡91.",
+      "deck": "COMMUNITY",
+      "effect": "GAIN_CREDITS",
+      "amount": 91
+    },
+    {
+      "id": "community_comm_repair",
+      "name": "Community Repair",
+      "description": "You fund local repairs. Pay ₡122.",
+      "deck": "COMMUNITY",
+      "effect": "PAY_CREDITS",
+      "amount": 122
+    },
+    {
+      "id": "community_investment",
+      "name": "Local Investment",
+      "description": "You back a promising venture. Pay ₡182.",
+      "deck": "COMMUNITY",
+      "effect": "PAY_CREDITS",
+      "amount": 182
+    },
+    {
+      "id": "community_lost_wallet",
+      "name": "Lost Credit Chip",
+      "description": "Recovered and returned to you. Receive ₡61.",
+      "deck": "COMMUNITY",
+      "effect": "GAIN_CREDITS",
+      "amount": 61
+    },
+    {
+      "id": "community_block_party",
+      "name": "Block Party",
+      "description": "You sponsor the celebration. Pay each player ₡30.",
+      "deck": "COMMUNITY",
+      "effect": "PAY_EACH",
+      "amount": 30
+    },
+    {
+      "id": "community_subsidy",
+      "name": "Subsidy",
+      "description": "A grant is approved. Receive ₡146.",
+      "deck": "COMMUNITY",
+      "effect": "GAIN_CREDITS",
+      "amount": 146
+    },
+    {
+      "id": "community_reset",
+      "name": "Zoning Reset",
+      "description": "Report to START and collect your reward.",
+      "deck": "COMMUNITY",
+      "effect": "MOVE_TO_SPACE",
+      "amount": 0,
+      "target_hint": "START"
+    },
+    {
+      "id": "community_release",
+      "name": "Permit Release",
+      "description": "Keep this card to leave Lockdown free of charge.",
+      "deck": "COMMUNITY",
+      "effect": "GET_OUT_CARD",
+      "amount": 0
+    },
+    {
+      "id": "community_levy",
+      "name": "Backdated Levy",
+      "description": "Assessment corrected. Pay ₡97.",
+      "deck": "COMMUNITY",
+      "effect": "PAY_CREDITS",
+      "amount": 97
+    }
+  ]
+}

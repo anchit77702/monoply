@@ -1,0 +1,685 @@
+{
+  "league": 5,
+  "theme": "Fantasy",
+  "board_name": "Royal Kingdom",
+  "visual_identity": "Castles, villages, magical landmarks",
+  "difficulty_direction": "Advanced",
+  "cumulative_rent_multiplier": 1.16985856,
+  "note": "Purchase prices are held constant across all leagues by design; only rent, rent_levels, tax and card amounts scale with the cumulative +4%/league multiplier. Board topology, space count (40) and layout are identical to League 1 in every league -- only names, flavor and the economy multiplier change.",
+  "spaces": [
+    {
+      "id": 0,
+      "type": "START",
+      "name": "Start"
+    },
+    {
+      "id": 1,
+      "type": "PROPERTY",
+      "name": "Village Path",
+      "district_color_group": "Bronze",
+      "purchase_price": 100,
+      "base_rent": 12,
+      "rent_levels": [
+        0,
+        35,
+        105,
+        316,
+        468,
+        643
+      ],
+      "building_cost": 50
+    },
+    {
+      "id": 2,
+      "type": "PROPERTY",
+      "name": "Cobblestone Lane",
+      "district_color_group": "Bronze",
+      "purchase_price": 100,
+      "base_rent": 14,
+      "rent_levels": [
+        0,
+        42,
+        117,
+        351,
+        526,
+        702
+      ],
+      "building_cost": 50
+    },
+    {
+      "id": 3,
+      "type": "PROPERTY",
+      "name": "Farmer's Row",
+      "district_color_group": "Bronze",
+      "purchase_price": 120,
+      "base_rent": 16,
+      "rent_levels": [
+        0,
+        49,
+        140,
+        398,
+        562,
+        749
+      ],
+      "building_cost": 50
+    },
+    {
+      "id": 4,
+      "type": "EVENT",
+      "name": "Town Crier"
+    },
+    {
+      "id": 5,
+      "type": "TRANSPORT",
+      "name": "Royal Carriage",
+      "purchase_price": 200,
+      "base_rent": 29
+    },
+    {
+      "id": 6,
+      "type": "PROPERTY",
+      "name": "Meadow Street",
+      "district_color_group": "Blue",
+      "purchase_price": 140,
+      "base_rent": 19,
+      "rent_levels": [
+        0,
+        56,
+        164,
+        468,
+        655,
+        842
+      ],
+      "building_cost": 100
+    },
+    {
+      "id": 7,
+      "type": "COMMUNITY",
+      "name": "Village Assembly"
+    },
+    {
+      "id": 8,
+      "type": "PROPERTY",
+      "name": "Enchanted Walk",
+      "district_color_group": "Blue",
+      "purchase_price": 140,
+      "base_rent": 19,
+      "rent_levels": [
+        0,
+        56,
+        164,
+        468,
+        655,
+        842
+      ],
+      "building_cost": 100
+    },
+    {
+      "id": 9,
+      "type": "PROPERTY",
+      "name": "Willow Avenue",
+      "district_color_group": "Blue",
+      "purchase_price": 160,
+      "base_rent": 23,
+      "rent_levels": [
+        0,
+        70,
+        211,
+        585,
+        819,
+        1053
+      ],
+      "building_cost": 100
+    },
+    {
+      "id": 10,
+      "type": "DETENTION",
+      "name": "Detention"
+    },
+    {
+      "id": 11,
+      "type": "PROPERTY",
+      "name": "Riverside Keep",
+      "district_color_group": "Cyan",
+      "purchase_price": 180,
+      "base_rent": 26,
+      "rent_levels": [
+        0,
+        77,
+        234,
+        643,
+        877,
+        1111
+      ],
+      "building_cost": 100
+    },
+    {
+      "id": 12,
+      "type": "UTILITY",
+      "name": "Enchanted Spring",
+      "purchase_price": 150,
+      "note": "Rent = dice roll x multiplier (per game rules), unaffected by theme scaling"
+    },
+    {
+      "id": 13,
+      "type": "PROPERTY",
+      "name": "Lakeside Path",
+      "district_color_group": "Cyan",
+      "purchase_price": 180,
+      "base_rent": 26,
+      "rent_levels": [
+        0,
+        77,
+        234,
+        643,
+        877,
+        1111
+      ],
+      "building_cost": 100
+    },
+    {
+      "id": 14,
+      "type": "PROPERTY",
+      "name": "Moat Crossing",
+      "district_color_group": "Cyan",
+      "purchase_price": 200,
+      "base_rent": 28,
+      "rent_levels": [
+        0,
+        84,
+        257,
+        702,
+        936,
+        1170
+      ],
+      "building_cost": 100
+    },
+    {
+      "id": 15,
+      "type": "TRANSPORT",
+      "name": "Griffin Post",
+      "purchase_price": 200,
+      "base_rent": 29
+    },
+    {
+      "id": 16,
+      "type": "PROPERTY",
+      "name": "Forest Grove",
+      "district_color_group": "Green",
+      "purchase_price": 220,
+      "base_rent": 30,
+      "rent_levels": [
+        0,
+        91,
+        281,
+        760,
+        994,
+        1228
+      ],
+      "building_cost": 150
+    },
+    {
+      "id": 17,
+      "type": "EVENT",
+      "name": "Town Crier"
+    },
+    {
+      "id": 18,
+      "type": "PROPERTY",
+      "name": "Elven Row",
+      "district_color_group": "Green",
+      "purchase_price": 220,
+      "base_rent": 30,
+      "rent_levels": [
+        0,
+        91,
+        281,
+        760,
+        994,
+        1228
+      ],
+      "building_cost": 150
+    },
+    {
+      "id": 19,
+      "type": "PROPERTY",
+      "name": "Mystic Trail",
+      "district_color_group": "Green",
+      "purchase_price": 240,
+      "base_rent": 33,
+      "rent_levels": [
+        0,
+        98,
+        304,
+        819,
+        1053,
+        1287
+      ],
+      "building_cost": 150
+    },
+    {
+      "id": 20,
+      "type": "FREE_PARK",
+      "name": "Free Park"
+    },
+    {
+      "id": 21,
+      "type": "PROPERTY",
+      "name": "Market Square",
+      "district_color_group": "Yellow",
+      "purchase_price": 260,
+      "base_rent": 35,
+      "rent_levels": [
+        0,
+        105,
+        328,
+        877,
+        1111,
+        1345
+      ],
+      "building_cost": 150
+    },
+    {
+      "id": 22,
+      "type": "COMMUNITY",
+      "name": "Village Assembly"
+    },
+    {
+      "id": 23,
+      "type": "PROPERTY",
+      "name": "Merchant Row",
+      "district_color_group": "Yellow",
+      "purchase_price": 260,
+      "base_rent": 35,
+      "rent_levels": [
+        0,
+        105,
+        328,
+        877,
+        1111,
+        1345
+      ],
+      "building_cost": 150
+    },
+    {
+      "id": 24,
+      "type": "PROPERTY",
+      "name": "Golden Fair",
+      "district_color_group": "Yellow",
+      "purchase_price": 280,
+      "base_rent": 37,
+      "rent_levels": [
+        0,
+        112,
+        351,
+        936,
+        1170,
+        1404
+      ],
+      "building_cost": 150
+    },
+    {
+      "id": 25,
+      "type": "TRANSPORT",
+      "name": "River Ferry",
+      "purchase_price": 200,
+      "base_rent": 29
+    },
+    {
+      "id": 26,
+      "type": "PROPERTY",
+      "name": "Wizard's Row",
+      "district_color_group": "Orange",
+      "purchase_price": 300,
+      "base_rent": 40,
+      "rent_levels": [
+        0,
+        119,
+        374,
+        994,
+        1228,
+        1462
+      ],
+      "building_cost": 200
+    },
+    {
+      "id": 27,
+      "type": "PROPERTY",
+      "name": "Alchemist Alley",
+      "district_color_group": "Orange",
+      "purchase_price": 300,
+      "base_rent": 40,
+      "rent_levels": [
+        0,
+        119,
+        374,
+        994,
+        1228,
+        1462
+      ],
+      "building_cost": 200
+    },
+    {
+      "id": 28,
+      "type": "UTILITY",
+      "name": "Mystic Flame",
+      "purchase_price": 150,
+      "note": "Rent = dice roll x multiplier (per game rules), unaffected by theme scaling"
+    },
+    {
+      "id": 29,
+      "type": "PROPERTY",
+      "name": "Dragon's Gate",
+      "district_color_group": "Orange",
+      "purchase_price": 320,
+      "base_rent": 42,
+      "rent_levels": [
+        0,
+        126,
+        398,
+        1053,
+        1287,
+        1521
+      ],
+      "building_cost": 200
+    },
+    {
+      "id": 30,
+      "type": "GO_TO_DETENTION",
+      "name": "Go To Detention"
+    },
+    {
+      "id": 31,
+      "type": "PROPERTY",
+      "name": "Royal Boulevard",
+      "district_color_group": "Red",
+      "purchase_price": 340,
+      "base_rent": 44,
+      "rent_levels": [
+        0,
+        133,
+        421,
+        1111,
+        1345,
+        1579
+      ],
+      "building_cost": 200
+    },
+    {
+      "id": 32,
+      "type": "PROPERTY",
+      "name": "Knight's Court",
+      "district_color_group": "Red",
+      "purchase_price": 340,
+      "base_rent": 44,
+      "rent_levels": [
+        0,
+        133,
+        421,
+        1111,
+        1345,
+        1579
+      ],
+      "building_cost": 200
+    },
+    {
+      "id": 33,
+      "type": "EVENT",
+      "name": "Town Crier"
+    },
+    {
+      "id": 34,
+      "type": "PROPERTY",
+      "name": "Castle Approach",
+      "district_color_group": "Red",
+      "purchase_price": 360,
+      "base_rent": 47,
+      "rent_levels": [
+        0,
+        140,
+        445,
+        1170,
+        1404,
+        1638
+      ],
+      "building_cost": 200
+    },
+    {
+      "id": 35,
+      "type": "TRANSPORT",
+      "name": "Mountain Pass",
+      "purchase_price": 200,
+      "base_rent": 29
+    },
+    {
+      "id": 36,
+      "type": "TAX",
+      "name": "Kingdom Tithe",
+      "amount": 175
+    },
+    {
+      "id": 37,
+      "type": "PROPERTY",
+      "name": "Grand Castle",
+      "district_color_group": "Premium",
+      "purchase_price": 400,
+      "base_rent": 58,
+      "rent_levels": [
+        0,
+        175,
+        526,
+        1287,
+        1521,
+        1872
+      ],
+      "building_cost": 250
+    },
+    {
+      "id": 38,
+      "type": "TAX",
+      "name": "Royal Levy",
+      "amount": 117
+    },
+    {
+      "id": 39,
+      "type": "PROPERTY",
+      "name": "Royal Palace",
+      "district_color_group": "Premium",
+      "purchase_price": 450,
+      "base_rent": 70,
+      "rent_levels": [
+        0,
+        211,
+        585,
+        1404,
+        1755,
+        2340
+      ],
+      "building_cost": 250
+    }
+  ],
+  "event_cards": [
+    {
+      "id": "event_power_surge",
+      "name": "Magic Surge",
+      "description": "The magic overloads in your favour. Receive ₡117.",
+      "deck": "EVENT",
+      "effect": "GAIN_CREDITS",
+      "amount": 117
+    },
+    {
+      "id": "event_broken_sign",
+      "name": "Broken Signage",
+      "description": "Local signage failure. Pay ₡88.",
+      "deck": "EVENT",
+      "effect": "PAY_CREDITS",
+      "amount": 88
+    },
+    {
+      "id": "event_delivery_bonus",
+      "name": "Delivery Bonus",
+      "description": "A freight contract pays out. Receive ₡58.",
+      "deck": "EVENT",
+      "effect": "GAIN_CREDITS",
+      "amount": 58
+    },
+    {
+      "id": "event_festival",
+      "name": "Local Festival",
+      "description": "Every other player pays you ₡29.",
+      "deck": "EVENT",
+      "effect": "COLLECT_FROM_EACH",
+      "amount": 29
+    },
+    {
+      "id": "event_investor",
+      "name": "Investor Interest",
+      "description": "A backer buys in. Receive ₡175.",
+      "deck": "EVENT",
+      "effect": "GAIN_CREDITS",
+      "amount": 175
+    },
+    {
+      "id": "event_fine",
+      "name": "Traffic Fine",
+      "description": "A minor violation. Pay ₡58.",
+      "deck": "EVENT",
+      "effect": "PAY_CREDITS",
+      "amount": 58
+    },
+    {
+      "id": "event_shortcut",
+      "name": "Shortcut",
+      "description": "Take the shortcut. Move forward 3 spaces.",
+      "deck": "EVENT",
+      "effect": "MOVE_RELATIVE",
+      "amount": 0,
+      "movement": 3
+    },
+    {
+      "id": "event_repair",
+      "name": "Emergency Repair",
+      "description": "Something breaks down. Pay ₡117.",
+      "deck": "EVENT",
+      "effect": "PAY_CREDITS",
+      "amount": 117
+    },
+    {
+      "id": "event_summons",
+      "name": "Royal Court Summons",
+      "description": "Report to the nearest transport hub.",
+      "deck": "EVENT",
+      "effect": "MOVE_TO_SPACE",
+      "amount": 0,
+      "target_hint": "nearest transport space"
+    },
+    {
+      "id": "event_curfew",
+      "name": "Curfew Sweep",
+      "description": "Detained by Royal Court. Go to The Dungeon.",
+      "deck": "EVENT",
+      "effect": "GO_TO_DETENTION",
+      "amount": 0
+    },
+    {
+      "id": "event_audit",
+      "name": "Royal Court Audit",
+      "description": "Pay ₡29 per basic property and ₡117 per premium property.",
+      "deck": "EVENT",
+      "effect": "REPAIR_PER_BUILDING",
+      "amount": 29,
+      "amount_premium": 117
+    },
+    {
+      "id": "event_clearance",
+      "name": "Clearance Pass",
+      "description": "Keep this card to leave The Dungeon free of charge.",
+      "deck": "EVENT",
+      "effect": "GET_OUT_CARD",
+      "amount": 0
+    }
+  ],
+  "community_cards": [
+    {
+      "id": "community_grant",
+      "name": "Royal Court Grant",
+      "description": "The Royal Court funds your district. Receive ₡234.",
+      "deck": "COMMUNITY",
+      "effect": "GAIN_CREDITS",
+      "amount": 234
+    },
+    {
+      "id": "community_refund",
+      "name": "Transport Refund",
+      "description": "Overpaid fares returned. Receive ₡88.",
+      "deck": "COMMUNITY",
+      "effect": "GAIN_CREDITS",
+      "amount": 88
+    },
+    {
+      "id": "community_comm_repair",
+      "name": "Community Repair",
+      "description": "You fund local repairs. Pay ₡117.",
+      "deck": "COMMUNITY",
+      "effect": "PAY_CREDITS",
+      "amount": 117
+    },
+    {
+      "id": "community_investment",
+      "name": "Local Investment",
+      "description": "You back a promising venture. Pay ₡175.",
+      "deck": "COMMUNITY",
+      "effect": "PAY_CREDITS",
+      "amount": 175
+    },
+    {
+      "id": "community_lost_wallet",
+      "name": "Lost Credit Chip",
+      "description": "Recovered and returned to you. Receive ₡58.",
+      "deck": "COMMUNITY",
+      "effect": "GAIN_CREDITS",
+      "amount": 58
+    },
+    {
+      "id": "community_block_party",
+      "name": "Block Party",
+      "description": "You sponsor the celebration. Pay each player ₡29.",
+      "deck": "COMMUNITY",
+      "effect": "PAY_EACH",
+      "amount": 29
+    },
+    {
+      "id": "community_subsidy",
+      "name": "Subsidy",
+      "description": "A grant is approved. Receive ₡140.",
+      "deck": "COMMUNITY",
+      "effect": "GAIN_CREDITS",
+      "amount": 140
+    },
+    {
+      "id": "community_reset",
+      "name": "Zoning Reset",
+      "description": "Report to START and collect your reward.",
+      "deck": "COMMUNITY",
+      "effect": "MOVE_TO_SPACE",
+      "amount": 0,
+      "target_hint": "START"
+    },
+    {
+      "id": "community_release",
+      "name": "Permit Release",
+      "description": "Keep this card to leave The Dungeon free of charge.",
+      "deck": "COMMUNITY",
+      "effect": "GET_OUT_CARD",
+      "amount": 0
+    },
+    {
+      "id": "community_levy",
+      "name": "Backdated Levy",
+      "description": "Assessment corrected. Pay ₡94.",
+      "deck": "COMMUNITY",
+      "effect": "PAY_CREDITS",
+      "amount": 94
+    }
+  ]
+}

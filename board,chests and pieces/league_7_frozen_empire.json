@@ -1,0 +1,685 @@
+{
+  "league": 7,
+  "theme": "Arctic",
+  "board_name": "Frozen Empire",
+  "visual_identity": "Ice cities, glaciers, aurora, frozen castles",
+  "difficulty_direction": "Expert",
+  "cumulative_rent_multiplier": 1.265319018,
+  "note": "Purchase prices are held constant across all leagues by design; only rent, rent_levels, tax and card amounts scale with the cumulative +4%/league multiplier. Board topology, space count (40) and layout are identical to League 1 in every league -- only names, flavor and the economy multiplier change.",
+  "spaces": [
+    {
+      "id": 0,
+      "type": "START",
+      "name": "Start"
+    },
+    {
+      "id": 1,
+      "type": "PROPERTY",
+      "name": "Frostbite Lane",
+      "district_color_group": "Bronze",
+      "purchase_price": 100,
+      "base_rent": 13,
+      "rent_levels": [
+        0,
+        38,
+        114,
+        342,
+        506,
+        696
+      ],
+      "building_cost": 50
+    },
+    {
+      "id": 2,
+      "type": "PROPERTY",
+      "name": "Icicle Row",
+      "district_color_group": "Bronze",
+      "purchase_price": 100,
+      "base_rent": 15,
+      "rent_levels": [
+        0,
+        46,
+        127,
+        380,
+        569,
+        759
+      ],
+      "building_cost": 50
+    },
+    {
+      "id": 3,
+      "type": "PROPERTY",
+      "name": "Snowdrift Street",
+      "district_color_group": "Bronze",
+      "purchase_price": 120,
+      "base_rent": 18,
+      "rent_levels": [
+        0,
+        53,
+        152,
+        430,
+        607,
+        810
+      ],
+      "building_cost": 50
+    },
+    {
+      "id": 4,
+      "type": "EVENT",
+      "name": "Storm Warning"
+    },
+    {
+      "id": 5,
+      "type": "TRANSPORT",
+      "name": "Icebreaker Ferry",
+      "purchase_price": 200,
+      "base_rent": 32
+    },
+    {
+      "id": 6,
+      "type": "PROPERTY",
+      "name": "Glacier Avenue",
+      "district_color_group": "Blue",
+      "purchase_price": 140,
+      "base_rent": 20,
+      "rent_levels": [
+        0,
+        61,
+        177,
+        506,
+        709,
+        911
+      ],
+      "building_cost": 100
+    },
+    {
+      "id": 7,
+      "type": "COMMUNITY",
+      "name": "Elder Lodge"
+    },
+    {
+      "id": 8,
+      "type": "PROPERTY",
+      "name": "Aurora Walk",
+      "district_color_group": "Blue",
+      "purchase_price": 140,
+      "base_rent": 20,
+      "rent_levels": [
+        0,
+        61,
+        177,
+        506,
+        709,
+        911
+      ],
+      "building_cost": 100
+    },
+    {
+      "id": 9,
+      "type": "PROPERTY",
+      "name": "Permafrost Path",
+      "district_color_group": "Blue",
+      "purchase_price": 160,
+      "base_rent": 25,
+      "rent_levels": [
+        0,
+        76,
+        228,
+        633,
+        886,
+        1139
+      ],
+      "building_cost": 100
+    },
+    {
+      "id": 10,
+      "type": "DETENTION",
+      "name": "Detention"
+    },
+    {
+      "id": 11,
+      "type": "PROPERTY",
+      "name": "Iceberg Bay",
+      "district_color_group": "Cyan",
+      "purchase_price": 180,
+      "base_rent": 28,
+      "rent_levels": [
+        0,
+        84,
+        253,
+        696,
+        949,
+        1202
+      ],
+      "building_cost": 100
+    },
+    {
+      "id": 12,
+      "type": "UTILITY",
+      "name": "Geothermal Vent",
+      "purchase_price": 150,
+      "note": "Rent = dice roll x multiplier (per game rules), unaffected by theme scaling"
+    },
+    {
+      "id": 13,
+      "type": "PROPERTY",
+      "name": "Frozen Fjord",
+      "district_color_group": "Cyan",
+      "purchase_price": 180,
+      "base_rent": 28,
+      "rent_levels": [
+        0,
+        84,
+        253,
+        696,
+        949,
+        1202
+      ],
+      "building_cost": 100
+    },
+    {
+      "id": 14,
+      "type": "PROPERTY",
+      "name": "Polar Cove",
+      "district_color_group": "Cyan",
+      "purchase_price": 200,
+      "base_rent": 30,
+      "rent_levels": [
+        0,
+        91,
+        278,
+        759,
+        1012,
+        1265
+      ],
+      "building_cost": 100
+    },
+    {
+      "id": 15,
+      "type": "TRANSPORT",
+      "name": "Snowmobile Route",
+      "purchase_price": 200,
+      "base_rent": 32
+    },
+    {
+      "id": 16,
+      "type": "PROPERTY",
+      "name": "Tundra Trail",
+      "district_color_group": "Green",
+      "purchase_price": 220,
+      "base_rent": 33,
+      "rent_levels": [
+        0,
+        99,
+        304,
+        822,
+        1076,
+        1329
+      ],
+      "building_cost": 150
+    },
+    {
+      "id": 17,
+      "type": "EVENT",
+      "name": "Storm Warning"
+    },
+    {
+      "id": 18,
+      "type": "PROPERTY",
+      "name": "Pine Ridge",
+      "district_color_group": "Green",
+      "purchase_price": 220,
+      "base_rent": 33,
+      "rent_levels": [
+        0,
+        99,
+        304,
+        822,
+        1076,
+        1329
+      ],
+      "building_cost": 150
+    },
+    {
+      "id": 19,
+      "type": "PROPERTY",
+      "name": "Northern Grove",
+      "district_color_group": "Green",
+      "purchase_price": 240,
+      "base_rent": 35,
+      "rent_levels": [
+        0,
+        106,
+        329,
+        886,
+        1139,
+        1392
+      ],
+      "building_cost": 150
+    },
+    {
+      "id": 20,
+      "type": "FREE_PARK",
+      "name": "Free Park"
+    },
+    {
+      "id": 21,
+      "type": "PROPERTY",
+      "name": "Frost Market",
+      "district_color_group": "Yellow",
+      "purchase_price": 260,
+      "base_rent": 38,
+      "rent_levels": [
+        0,
+        114,
+        354,
+        949,
+        1202,
+        1455
+      ],
+      "building_cost": 150
+    },
+    {
+      "id": 22,
+      "type": "COMMUNITY",
+      "name": "Elder Lodge"
+    },
+    {
+      "id": 23,
+      "type": "PROPERTY",
+      "name": "Ice Bazaar",
+      "district_color_group": "Yellow",
+      "purchase_price": 260,
+      "base_rent": 38,
+      "rent_levels": [
+        0,
+        114,
+        354,
+        949,
+        1202,
+        1455
+      ],
+      "building_cost": 150
+    },
+    {
+      "id": 24,
+      "type": "PROPERTY",
+      "name": "Crystal Fair",
+      "district_color_group": "Yellow",
+      "purchase_price": 280,
+      "base_rent": 40,
+      "rent_levels": [
+        0,
+        121,
+        380,
+        1012,
+        1265,
+        1518
+      ],
+      "building_cost": 150
+    },
+    {
+      "id": 25,
+      "type": "TRANSPORT",
+      "name": "Glacier Rail",
+      "purchase_price": 200,
+      "base_rent": 32
+    },
+    {
+      "id": 26,
+      "type": "PROPERTY",
+      "name": "Blizzard Row",
+      "district_color_group": "Orange",
+      "purchase_price": 300,
+      "base_rent": 43,
+      "rent_levels": [
+        0,
+        129,
+        405,
+        1076,
+        1329,
+        1582
+      ],
+      "building_cost": 200
+    },
+    {
+      "id": 27,
+      "type": "PROPERTY",
+      "name": "Frostspire Avenue",
+      "district_color_group": "Orange",
+      "purchase_price": 300,
+      "base_rent": 43,
+      "rent_levels": [
+        0,
+        129,
+        405,
+        1076,
+        1329,
+        1582
+      ],
+      "building_cost": 200
+    },
+    {
+      "id": 28,
+      "type": "UTILITY",
+      "name": "Ice Meltwater Co.",
+      "purchase_price": 150,
+      "note": "Rent = dice roll x multiplier (per game rules), unaffected by theme scaling"
+    },
+    {
+      "id": 29,
+      "type": "PROPERTY",
+      "name": "Snowbound Street",
+      "district_color_group": "Orange",
+      "purchase_price": 320,
+      "base_rent": 46,
+      "rent_levels": [
+        0,
+        137,
+        430,
+        1139,
+        1392,
+        1645
+      ],
+      "building_cost": 200
+    },
+    {
+      "id": 30,
+      "type": "GO_TO_DETENTION",
+      "name": "Go To Detention"
+    },
+    {
+      "id": 31,
+      "type": "PROPERTY",
+      "name": "Frozen Boulevard",
+      "district_color_group": "Red",
+      "purchase_price": 340,
+      "base_rent": 48,
+      "rent_levels": [
+        0,
+        144,
+        456,
+        1202,
+        1455,
+        1708
+      ],
+      "building_cost": 200
+    },
+    {
+      "id": 32,
+      "type": "PROPERTY",
+      "name": "Glacial Court",
+      "district_color_group": "Red",
+      "purchase_price": 340,
+      "base_rent": 48,
+      "rent_levels": [
+        0,
+        144,
+        456,
+        1202,
+        1455,
+        1708
+      ],
+      "building_cost": 200
+    },
+    {
+      "id": 33,
+      "type": "EVENT",
+      "name": "Storm Warning"
+    },
+    {
+      "id": 34,
+      "type": "PROPERTY",
+      "name": "Ice Palace Row",
+      "district_color_group": "Red",
+      "purchase_price": 360,
+      "base_rent": 51,
+      "rent_levels": [
+        0,
+        152,
+        481,
+        1265,
+        1518,
+        1771
+      ],
+      "building_cost": 200
+    },
+    {
+      "id": 35,
+      "type": "TRANSPORT",
+      "name": "Sled Dog Trail",
+      "purchase_price": 200,
+      "base_rent": 32
+    },
+    {
+      "id": 36,
+      "type": "TAX",
+      "name": "Winter Levy",
+      "amount": 190
+    },
+    {
+      "id": 37,
+      "type": "PROPERTY",
+      "name": "Aurora Citadel",
+      "district_color_group": "Premium",
+      "purchase_price": 400,
+      "base_rent": 63,
+      "rent_levels": [
+        0,
+        190,
+        569,
+        1392,
+        1645,
+        2025
+      ],
+      "building_cost": 250
+    },
+    {
+      "id": 38,
+      "type": "TAX",
+      "name": "Ice Toll",
+      "amount": 127
+    },
+    {
+      "id": 39,
+      "type": "PROPERTY",
+      "name": "Ice Throne",
+      "district_color_group": "Premium",
+      "purchase_price": 450,
+      "base_rent": 76,
+      "rent_levels": [
+        0,
+        228,
+        633,
+        1518,
+        1898,
+        2531
+      ],
+      "building_cost": 250
+    }
+  ],
+  "event_cards": [
+    {
+      "id": "event_power_surge",
+      "name": "Storm Surge",
+      "description": "The storm overloads in your favour. Receive ₡127.",
+      "deck": "EVENT",
+      "effect": "GAIN_CREDITS",
+      "amount": 127
+    },
+    {
+      "id": "event_broken_sign",
+      "name": "Broken Signage",
+      "description": "Local signage failure. Pay ₡95.",
+      "deck": "EVENT",
+      "effect": "PAY_CREDITS",
+      "amount": 95
+    },
+    {
+      "id": "event_delivery_bonus",
+      "name": "Delivery Bonus",
+      "description": "A freight contract pays out. Receive ₡63.",
+      "deck": "EVENT",
+      "effect": "GAIN_CREDITS",
+      "amount": 63
+    },
+    {
+      "id": "event_festival",
+      "name": "Local Festival",
+      "description": "Every other player pays you ₡32.",
+      "deck": "EVENT",
+      "effect": "COLLECT_FROM_EACH",
+      "amount": 32
+    },
+    {
+      "id": "event_investor",
+      "name": "Investor Interest",
+      "description": "A backer buys in. Receive ₡190.",
+      "deck": "EVENT",
+      "effect": "GAIN_CREDITS",
+      "amount": 190
+    },
+    {
+      "id": "event_fine",
+      "name": "Traffic Fine",
+      "description": "A minor violation. Pay ₡63.",
+      "deck": "EVENT",
+      "effect": "PAY_CREDITS",
+      "amount": 63
+    },
+    {
+      "id": "event_shortcut",
+      "name": "Shortcut",
+      "description": "Take the shortcut. Move forward 3 spaces.",
+      "deck": "EVENT",
+      "effect": "MOVE_RELATIVE",
+      "amount": 0,
+      "movement": 3
+    },
+    {
+      "id": "event_repair",
+      "name": "Emergency Repair",
+      "description": "Something breaks down. Pay ₡127.",
+      "deck": "EVENT",
+      "effect": "PAY_CREDITS",
+      "amount": 127
+    },
+    {
+      "id": "event_summons",
+      "name": "Elder Council Summons",
+      "description": "Report to the nearest transport hub.",
+      "deck": "EVENT",
+      "effect": "MOVE_TO_SPACE",
+      "amount": 0,
+      "target_hint": "nearest transport space"
+    },
+    {
+      "id": "event_curfew",
+      "name": "Curfew Sweep",
+      "description": "Detained by Elder Council. Go to Ice Cell.",
+      "deck": "EVENT",
+      "effect": "GO_TO_DETENTION",
+      "amount": 0
+    },
+    {
+      "id": "event_audit",
+      "name": "Elder Council Audit",
+      "description": "Pay ₡32 per basic property and ₡127 per premium property.",
+      "deck": "EVENT",
+      "effect": "REPAIR_PER_BUILDING",
+      "amount": 32,
+      "amount_premium": 127
+    },
+    {
+      "id": "event_clearance",
+      "name": "Clearance Pass",
+      "description": "Keep this card to leave Ice Cell free of charge.",
+      "deck": "EVENT",
+      "effect": "GET_OUT_CARD",
+      "amount": 0
+    }
+  ],
+  "community_cards": [
+    {
+      "id": "community_grant",
+      "name": "Elder Council Grant",
+      "description": "The Elder Council funds your district. Receive ₡253.",
+      "deck": "COMMUNITY",
+      "effect": "GAIN_CREDITS",
+      "amount": 253
+    },
+    {
+      "id": "community_refund",
+      "name": "Transport Refund",
+      "description": "Overpaid fares returned. Receive ₡95.",
+      "deck": "COMMUNITY",
+      "effect": "GAIN_CREDITS",
+      "amount": 95
+    },
+    {
+      "id": "community_comm_repair",
+      "name": "Community Repair",
+      "description": "You fund local repairs. Pay ₡127.",
+      "deck": "COMMUNITY",
+      "effect": "PAY_CREDITS",
+      "amount": 127
+    },
+    {
+      "id": "community_investment",
+      "name": "Local Investment",
+      "description": "You back a promising venture. Pay ₡190.",
+      "deck": "COMMUNITY",
+      "effect": "PAY_CREDITS",
+      "amount": 190
+    },
+    {
+      "id": "community_lost_wallet",
+      "name": "Lost Credit Chip",
+      "description": "Recovered and returned to you. Receive ₡63.",
+      "deck": "COMMUNITY",
+      "effect": "GAIN_CREDITS",
+      "amount": 63
+    },
+    {
+      "id": "community_block_party",
+      "name": "Block Party",
+      "description": "You sponsor the celebration. Pay each player ₡32.",
+      "deck": "COMMUNITY",
+      "effect": "PAY_EACH",
+      "amount": 32
+    },
+    {
+      "id": "community_subsidy",
+      "name": "Subsidy",
+      "description": "A grant is approved. Receive ₡152.",
+      "deck": "COMMUNITY",
+      "effect": "GAIN_CREDITS",
+      "amount": 152
+    },
+    {
+      "id": "community_reset",
+      "name": "Zoning Reset",
+      "description": "Report to START and collect your reward.",
+      "deck": "COMMUNITY",
+      "effect": "MOVE_TO_SPACE",
+      "amount": 0,
+      "target_hint": "START"
+    },
+    {
+      "id": "community_release",
+      "name": "Permit Release",
+      "description": "Keep this card to leave Ice Cell free of charge.",
+      "deck": "COMMUNITY",
+      "effect": "GET_OUT_CARD",
+      "amount": 0
+    },
+    {
+      "id": "community_levy",
+      "name": "Backdated Levy",
+      "description": "Assessment corrected. Pay ₡101.",
+      "deck": "COMMUNITY",
+      "effect": "PAY_CREDITS",
+      "amount": 101
+    }
+  ]
+}
